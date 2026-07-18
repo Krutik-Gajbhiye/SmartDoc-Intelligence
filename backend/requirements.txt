@@ -1,0 +1,35 @@
+# DocMind AI – Backend Requirements (Python 3.14 compatible)
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+sqlalchemy>=2.0.30
+alembic>=1.13.1
+aiosqlite>=0.20.0
+
+# File processing
+python-docx>=0.8.11
+python-pptx>=0.6.21
+PyPDF2>=3.0.1
+pymupdf>=1.24.0
+Pillow>=10.0.0
+
+# NLP
+langdetect>=1.0.9
+
+# AI APIs
+google-generativeai>=0.7.2
+groq>=0.9.0
+openai>=1.30.3
+
+# Utilities
+python-dotenv>=1.0.1
+httpx>=0.27.0
+aiofiles>=23.2.1
+pydantic>=2.11.0
+pydantic-settings>=2.2.1
+cloudinary>=1.40.0
+reportlab>=4.2.0
+loguru>=0.7.2
+slowapi>=0.1.9
